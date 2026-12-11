@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Константинов Константин — Portfolio 2.0</title>
+  <meta name="description" content="Персональное портфолио разработчика Константинова Константина: 5 проектов курса AI Level UP — сайты, браузерная игра, Habit RPG, Telegram-бот и MovieMatch.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- НАВИГАЦИЯ -->
+  <header class="nav" id="topNav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="На главную">
+        <span class="logo-mark">КК</span>
+        <span class="logo-text">Portfolio 2.0</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#compare">До / После</a>
+        <a href="#journey">Мой путь</a>
+        <a href="#next-goals">Цели</a>
+        <a href="#links">Ссылки</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему" title="Сменить тему (Светлая / Тёмная / Авто)">💻</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- МОБИЛЬНОЕ МЕНЮ -->
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#projects">Проекты</a>
+      <a href="#compare">До / После</a>
+      <a href="#journey">Мой путь</a>
+      <a href="#next-goals">Цели</a>
+      <a href="#links">Ссылки</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <div class="hero-badge">🚀 AI Level UP · Portfolio 2.0</div>
+          <h1 class="hero-name" id="heroName" title="Нажми 5 раз...">Константинов<br>Константин</h1>
+          <p class="hero-subtitle">Начинающий AI-разработчик</p>
+          <p class="hero-text">
+            Создаю веб-приложения, браузерные игры, облачные трекеры с Telegram-ботами и сервисы на базе внешних API.
+            Здесь собраны пять реальных проектов, которые я сделал за семестр — от первой HTML-страницы до работы с Python и REST API.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">Смотреть проекты →</a>
+            <a href="https://github.com/Conniedbdh" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">💻 Мой GitHub</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-pill">
+              <strong id="heroProjectsCount">5</strong>
+              <span>проектов</span>
+            </div>
+            <div class="metric-pill">
+              <strong>4</strong>
+              <span>живых демо</span>
+            </div>
+            <div class="metric-pill">
+              <strong>8+</strong>
+              <span>технологий</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="avatar-shell">
+            <div class="avatar-ring"></div>
+            <div class="avatar-core">👨‍💻</div>
+            <div class="floating-chip chip-1">HTML · CSS · JS</div>
+            <div class="floating-chip chip-2">Python · TMDB API</div>
+            <div class="floating-chip chip-3">Apps Script · Bot</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. ОБО МНЕ -->
+    <section class="section" id="about">
+      <div class="section-head reveal">
+        <span class="section-kicker">01 · Знакомство</span>
+        <h2 class="section-title">Обо мне</h2>
+        <p class="section-subtitle">Кто я, чем увлекаюсь и как подхожу к разработке</p>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-card reveal">
+          <p>
+            Меня зовут Константин, мне 17 лет. Я учусь разработке приложений и использованию ИИ как инженерного инструмента на курсе <strong>AI Level UP</strong>.
+          </p>
+          <p>
+            Мне важно не просто сгенерировать код, а понимать, как он устроен внутри: проверять поведение в браузере и консоли, находить ошибки, дорабатывать интерфейс и добавлять собственные функции.
+          </p>
+          <p>
+            Во всех веб-проектах я придерживаюсь единого визуального стиля — чистой сине-бирюзовой палитры, адаптивности под телефон и поддержки светлой, тёмной и автоматической тем.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-num">17</span>
+              <span class="highlight-label">лет</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num" id="aboutProjectsCount">5</span>
+              <span class="highlight-label">проектов в портфолио</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-num">3</span>
+              <span class="highlight-label">главных интереса</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="interests-stack reveal">
+          <article class="interest-card">
+            <div class="interest-icon">📱</div>
+            <div>
+              <h3>Мобильные приложения</h3>
+              <p>Удобные и аккуратные сервисы, которыми приятно пользоваться каждый день со смартфона.</p>
+            </div>
+          </article>
+          <article class="interest-card">
+            <div class="interest-icon">🎮</div>
+            <div>
+              <h3>Игры и механики</h3>
+              <p>Интерактивная логика, уровни, комбо-системы, анимации и живой отклик интерфейса.</p>
+            </div>
+          </article>
+          <article class="interest-card">
+            <div class="interest-icon">👁️</div>
+            <div>
+              <h3>Компьютерное зрение и AI</h3>
+              <p>Технологии, которые помогают программам понимать данные, изображения и помогать человеку.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. МОИ НАВЫКИ (PRO: интерактивная шкала и фильтры) -->
+    <section class="section section-tinted" id="skills">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 · Технологии</span>
+          <h2 class="section-title">Мои навыки</h2>
+          <p class="section-subtitle">Только те технологии и инструменты, которые я реально применял в проектах</p>
+        </div>
+
+        <div class="filter-bar reveal" id="skillFilters" role="tablist" aria-label="Фильтр навыков">
+          <button class="filter-btn active" type="button" data-skill-filter="all">Все навыки</button>
+          <button class="filter-btn" type="button" data-skill-filter="frontend">Frontend</button>
+          <button class="filter-btn" type="button" data-skill-filter="backend">Backend и API</button>
+          <button class="filter-btn" type="button" data-skill-filter="tools">Инструменты</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Генерируется из массива SKILLS в script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. МОИ ПРОЕКТЫ (BASE + PRO: JS-массив, фильтры, модалки) -->
+    <section class="section" id="projects">
+      <div class="section-head reveal">
+        <span class="section-kicker">03 · Практические работы 01–05</span>
+        <h2 class="section-title">Мои проекты</h2>
+        <p class="section-subtitle">Пять законченных приложений со скриншотами, описанием личного вклада и рабочими демонстрациями</p>
+      </div>
+
+      <div class="projects-toolbar reveal">
+        <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Фильтр проектов">
+          <button class="filter-btn active" type="button" data-project-filter="all">Все (5)</button>
+          <button class="filter-btn" type="button" data-project-filter="web">Web и JS</button>
+          <button class="filter-btn" type="button" data-project-filter="game">Игры</button>
+          <button class="filter-btn" type="button" data-project-filter="cloud">Облако и Telegram</button>
+          <button class="filter-btn" type="button" data-project-filter="python">Python и API</button>
+        </div>
+
+        <div class="projects-counter" id="projectsCounter">Показано: 5 из 5</div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Карточки генерируются из массива PROJECTS в script.js -->
+      </div>
+    </section>
+
+    <!-- PRO: СРАВНЕНИЕ «ДО / ПОСЛЕ» (Эволюция практики №1 -> Portfolio 2.0) -->
+    <section class="section section-tinted" id="compare">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-kicker">PRO · Эволюция сайта</span>
+          <h2 class="section-title">До и После</h2>
+          <p class="section-subtitle">Как мой первый одностраничный сайт из практики №1 вырос в полноценное портфолио разработчика</p>
+        </div>
+
+        <div class="compare-grid reveal">
+          <article class="compare-card">
+            <div class="compare-badge">Было · Практика №1</div>
+            <div class="compare-image-wrap">
+              <img src="assets/01-site.png" alt="Скриншот первого сайта из практики №1" loading="lazy">
+            </div>
+            <h3>Мой первый сайт (v1)</h3>
+            <ul class="compare-list">
+              <li>Один файл <code>index.html</code> со стилями и скриптом внутри.</li>
+              <li>Только 1 карточка-заглушка без реальных скриншотов проектов.</li>
+              <li>В блоке контактов были шаблонные ссылки-заглушки.</li>
+              <li>На телефонах верхняя навигация просто скрывалась.</li>
+            </ul>
+            <a href="backup-v1/index.html" class="btn btn-secondary btn-sm" target="_blank" rel="noopener noreferrer">Открыть резервную копию v1 ↗</a>
+          </article>
+
+          <article class="compare-card compare-card-after">
+            <div class="compare-badge compare-badge-accent">Стало · Portfolio 2.0</div>
+            <div class="compare-preview-box">
+              <div class="compare-mini-grid">
+                <div class="mini-pill">5 реальных проектов</div>
+                <div class="mini-pill">Фильтры и модалки</div>
+                <div class="mini-pill">Шкала навыков</div>
+                <div class="mini-pill">Мобильное меню</div>
+                <div class="mini-pill">Данные в script.js</div>
+                <div class="mini-pill">Реальные ссылки</div>
+              </div>
+            </div>
+            <h3>Портфолио разработчика (v2)</h3>
+            <ul class="compare-list">
+              <li>Чистая структура: <code>index.html</code>, <code>styles.css</code>, <code>script.js</code>, папка <code>assets/</code> и копия <code>backup-v1/</code>.</li>
+              <li>5 реальных проектов со скриншотами, фильтрацией и подробными кейсами в модальных окнах.</li>
+              <li>Интерактивная шкала навыков, таймлайн пути за семестр и конкретные следующие цели.</li>
+              <li>Удобное бургер-меню на смартфонах, сохранение темы и только настоящие проверенные ссылки.</li>
+            </ul>
+            <a href="#projects" class="btn btn-primary btn-sm">Перейти к проектам ↑</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. МОЙ ПУТЬ -->
+    <section class="section" id="journey">
+      <div class="section-head reveal">
+        <span class="section-kicker">04 · Прогресс за семестр</span>
+        <h2 class="section-title">Мой путь</h2>
+        <p class="section-subtitle">С чего я начал в начале семестра и к чему пришёл в финальной миссии</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot">01</div>
+          <div class="timeline-body">
+            <div class="timeline-meta">Старт · HTML, CSS, JavaScript</div>
+            <h3>Первая веб-страница и GitHub Pages</h3>
+            <p>Разобрался со структурой HTML-документа, CSS-переменными и переключением тем, собрал свою первую визитку, добавил пасхалку и впервые опубликовал сайт в интернете.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot">02</div>
+          <div class="timeline-body">
+            <div class="timeline-meta">Логика и события · Canvas + Web Audio</div>
+            <h3>Браузерная игра «Тетрис»</h3>
+            <p>Научился работать с игровым циклом, обработкой клавиатуры, отладкой ошибок через DevTools Console и реализовал собственную механику уровней, Combo и режима «x2 Лихорадка».</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot">03</div>
+          <div class="timeline-body">
+            <div class="timeline-meta">Хранение данных · JSON и localStorage</div>
+            <h3>QuestFlow — Habit RPG</h3>
+            <p>Освоил CRUD-операции, сериализацию объектов через <code>JSON.stringify / JSON.parse</code>, защиту от некорректного ввода и сохранение прогресса (XP и уровней) в браузере.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot">04</div>
+          <div class="timeline-body">
+            <div class="timeline-meta">Облако и интеграции · Apps Script + Telegram</div>
+            <h3>QuestFlow Cloud — Smart Tracker</h3>
+            <p>Вывел трекер в облако: связал веб-приложение, Google Sheets и Telegram-бота через webhook, реализовал категории, серии дней, 7-дневную статистику и безопасное хранение токена.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot">05</div>
+          <div class="timeline-body">
+            <div class="timeline-meta">Внешние данные · Python + TMDB REST API</div>
+            <h3>MovieMatch на Streamlit</h3>
+            <p>Написал Python-приложение с запросами к реальному TMDB API, параметрами фильтрации, обработкой HTTP-ошибок (401, 429), хранением секрета в <code>.env</code> и локальным избранным.</p>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot">12</div>
+          <div class="timeline-body">
+            <div class="timeline-meta">Финал семестра · Portfolio 2.0</div>
+            <h3>Собрал все проекты в публичное портфолио</h3>
+            <p>Переработал свой первый сайт в современное портфолио разработчика с кейсами, фильтрами, документацией и публикацией на GitHub Pages.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06. МОИ СЛЕДУЮЩИЕ ЦЕЛИ -->
+    <section class="section section-tinted" id="next-goals">
+      <div class="section-inner">
+        <div class="section-head reveal">
+          <span class="section-kicker">05 · План развития</span>
+          <h2 class="section-title">Мои следующие цели</h2>
+          <p class="section-subtitle">Технологии и проекты, которые я хочу освоить на следующем этапе</p>
+        </div>
+
+        <div class="goals-grid">
+          <article class="goal-card reveal">
+            <div class="goal-icon">📱</div>
+            <h3>Мобильная разработка</h3>
+            <p>Освоить создание кроссплатформенных мобильных приложений и перенести идеи вроде QuestFlow в полноценное приложение на смартфон.</p>
+          </article>
+
+          <article class="goal-card reveal">
+            <div class="goal-icon">👁️</div>
+            <h3>Компьютерное зрение и ML</h3>
+            <p>Изучить базовые алгоритмы машинного обучения и библиотеки Python для анализа данных и распознавания изображений.</p>
+          </article>
+
+          <article class="goal-card reveal">
+            <div class="goal-icon">⚙️</div>
+            <h3>Backend и деплой сервисов</h3>
+            <p>Научиться разворачивать Python-приложения, базы данных и Telegram-ботов на постоянных серверах, а не только локально.</p>
+          </article>
+
+          <article class="goal-card reveal">
+            <div class="goal-icon">🎮</div>
+            <h3>Сложные игровые механики</h3>
+            <p>Сделать следующий игровой проект с более богатой физикой, уровнями, сохранениями и продуманной архитектурой модулей.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07. МОИ ССЫЛКИ -->
+    <section class="section" id="links">
+      <div class="links-box reveal">
+        <span class="section-kicker">06 · Ссылки и репозитории</span>
+        <h2 class="section-title">Мои ссылки</h2>
+        <p class="section-subtitle">Профиль GitHub и прямые ссылки на опубликованные проекты</p>
+
+        <div class="links-grid">
+          <a href="https://github.com/Conniedbdh" class="link-tile link-tile-primary" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon">💻</span>
+            <span class="link-text">
+              <strong>GitHub — Conniedbdh</strong>
+              <small>Все публичные репозитории и исходный код</small>
+            </span>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a href="https://Conniedbdh.github.io/my-first-site/" class="link-tile" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon">🌐</span>
+            <span class="link-text">
+              <strong>Мой первый сайт</strong>
+              <small>GitHub Pages · Практика №1</small>
+            </span>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a href="https://Conniedbdh.github.io/my-first-game/" class="link-tile" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon">🎮</span>
+            <span class="link-text">
+              <strong>Тетрис (Combo & x2)</strong>
+              <small>GitHub Pages · Практика №2</small>
+            </span>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a href="https://Conniedbdh.github.io/habit-rpg/" class="link-tile" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon">⚔️</span>
+            <span class="link-text">
+              <strong>QuestFlow — Habit RPG</strong>
+              <small>GitHub Pages · Практика №3</small>
+            </span>
+            <span class="link-arrow">↗</span>
+          </a>
+
+          <a href="https://script.google.com/macros/s/AKfycbzze_QsFtT7l11a1k8p6mk_W16_7XlG4ZwAmW8_u5Fv8smUEpcFDB03Hx1nhKBnKL0JXQ/exec" class="link-tile" target="_blank" rel="noopener noreferrer">
+            <span class="link-icon">☁️</span>
+            <span class="link-text">
+              <strong>QuestFlow Cloud</strong>
+              <small>Google Apps Script Web App · Практика №4</small>
+            </span>
+            <span class="link-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2026 Константинов Константин · Portfolio 2.0 (AI Level UP)</p>
+      <p class="footer-note">Сделано на HTML, CSS и JavaScript · Без секретных токенов и сторонних трекеров</p>
+    </div>
+  </footer>
+
+  <!-- КНОПКА НАВЕРХ -->
+  <button class="scroll-top" id="scrollTopBtn" type="button" aria-label="Наверх" title="Наверх">↑</button>
+
+  <!-- МОДАЛЬНОЕ ОКНО ПРОЕКТА (PRO) -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Закрыть окно">✕</button>
+      <div class="modal-content" id="modalContent">
+        <!-- Заполняется динамически из script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ПАСХАЛКА (сохранена и обновлена из практики №1) -->
+  <div class="secret-toast" id="secretToast" role="status" aria-live="polite">
+    🎉 Пасхалка из практики №1 всё ещё на месте! Спасибо, что посмотрел моё портфолио!
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

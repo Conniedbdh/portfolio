@@ -1,8 +1,9 @@
-Сайт (GitHub Pages): https://Conniedbdh.github.io/my-first-site/
-Репозиторий (GitHub): https://github.com/Conniedbdh/my-first-site
+Сайт (GitHub Pages): https://conniedbdh.github.io/portfolio/
+Репозиторий (GitHub): https://github.com/Conniedbdh/portfolio
 Профиль GitHub: https://github.com/Conniedbdh
 
 Дополнительные опубликованные проекты:
+01. Мой первый сайт: https://Conniedbdh.github.io/my-first-site/
 02. Тетрис: https://Conniedbdh.github.io/my-first-game/
 03. QuestFlow (Habit RPG): https://Conniedbdh.github.io/habit-rpg/
 04. QuestFlow Cloud (Web App): https://script.google.com/macros/s/AKfycbzze_QsFtT7l11a1k8p6mk_W16_7XlG4ZwAmW8_u5Fv8smUEpcFDB03Hx1nhKBnKL0JXQ/exec
